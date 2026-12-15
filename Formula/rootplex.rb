@@ -1,28 +1,28 @@
 class Rootplex < Formula
   desc "Open-source workspace server and terminal multiplexer"
   homepage "https://github.com/kitknox/rootplex"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kitknox/rootplex/releases/download/v0.1.1/rootplex_0.1.1_darwin_arm64.tar.gz"
-      sha256 "a804ffe03e6deb975440fc1300e74123d4d4eb159be32cde085dc6c6c6a43b4d"
+      url "https://github.com/kitknox/rootplex/releases/download/v0.1.2/rootplex_0.1.2_darwin_arm64.tar.gz"
+      sha256 "8dbefb8e7dcd36ca0d3e26348ee930362eb8c674d1a4c36ea029cd892a73d4eb"
     end
     on_intel do
-      url "https://github.com/kitknox/rootplex/releases/download/v0.1.1/rootplex_0.1.1_darwin_amd64.tar.gz"
-      sha256 "2f88052481c02158426d60f00211594c5a9894935aec02e9fde8ae41bde86494"
+      url "https://github.com/kitknox/rootplex/releases/download/v0.1.2/rootplex_0.1.2_darwin_amd64.tar.gz"
+      sha256 "463d1080a15281f1fee21b9a4b2fb59ba39c4960c299b6a3c328ca7acba03bbe"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kitknox/rootplex/releases/download/v0.1.1/rootplex_0.1.1_linux_arm64.tar.gz"
-      sha256 "3104eaad037d343af130b677d08092214c71a9e911e3805ec296ee4001c6ccd7"
+      url "https://github.com/kitknox/rootplex/releases/download/v0.1.2/rootplex_0.1.2_linux_arm64.tar.gz"
+      sha256 "676cb27de58fee0370651958d598111f3f15264e620b4208f125fe34759473a3"
     end
     on_intel do
-      url "https://github.com/kitknox/rootplex/releases/download/v0.1.1/rootplex_0.1.1_linux_amd64.tar.gz"
-      sha256 "adbe24654885ff325f67d742fa4e06c7b894d44413c6e55088f961eeea84b0fe"
+      url "https://github.com/kitknox/rootplex/releases/download/v0.1.2/rootplex_0.1.2_linux_amd64.tar.gz"
+      sha256 "672728d4953b23250feb98618da6ede2167a5e93bca86a349691e288e61db85e"
     end
   end
 
